@@ -1,0 +1,6 @@
+{
+  "name": "Magic World",
+  "description": "Playable 3D-style fantasy adventure game starring Lia and her fairy companion, featuring virtual joystick exploration, jumping, collectible stars, spaceship transitions, character customization, and English/Persian support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
